@@ -12,4 +12,4 @@ FlipDuo is an LSPosed module for the cover screen on Xiaomi MIX Flip and MIX Fli
 
 [Source and build instructions](https://github.com/lilyzhaun/flipduo) · [简体中文说明](https://github.com/lilyzhaun/flipduo/blob/main/README.zh-CN.md) · [Support](https://github.com/lilyzhaun/flipduo/issues)
 
-For version 0.7.30 (198), see the [corresponding source](https://github.com/lilyzhaun/flipduo/tree/v0.7.30), [license notices](https://github.com/lilyzhaun/flipduo/blob/v0.7.30/NOTICE.md) and [release notes](https://github.com/lilyzhaun/flipduo/releases/tag/v0.7.30).
+See the [latest module release](https://github.com/Xposed-Modules-Repo/com.flipduo.module/releases/latest) for the signed APK. Each release links to its matching source tag in the [upstream release history](https://github.com/lilyzhaun/flipduo/releases), where the source and license notices for that version are available.
